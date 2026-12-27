@@ -2,7 +2,7 @@
 
 **Bilingual e-commerce support prototype with policy citations**
 
-[简体中文](README.md) · [30-second video](media/Capelet-Support-Desk-Demo.mp4) · [Online video showcase](https://capelet-support-desk-demo.todaypay-6043.chatgpt.site)
+[简体中文](README.md) · [30-second video](Capelet-Support-Desk-Demo.mp4) · [Online video showcase](https://capelet-support-desk-demo.todaypay-6043.chatgpt.site)
 
 > Portfolio showcase only. This repository contains documentation and a demonstration video, not application source code. The project is an independent, AI-assisted JavaScript prototype using a fictional electronics store and sample policies.
 
@@ -29,7 +29,7 @@ Capelet Support Desk matches supported questions to documented clauses and expos
 2. Change the input to 30 days; inspect the within-window result.
 3. Ask about shipping to Poland; because the sample policy does not cover it, create a support follow-up draft instead of receiving an unsupported promise.
 
-[Watch or download the video](media/Capelet-Support-Desk-Demo.mp4)
+[Watch or download the video](Capelet-Support-Desk-Demo.mp4)
 
 The [online showcase](https://capelet-support-desk-demo.todaypay-6043.chatgpt.site) provides video playback. It is a video presentation page, not a live interactive support application.
 
