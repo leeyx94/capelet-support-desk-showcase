@@ -1,6 +1,6 @@
 # Capelet Support Desk｜中英双语电商客服原型
 
-[English](README.en.md) · [30秒演示视频](media/Capelet-Support-Desk-Demo.mp4) · [在线视频展示页](https://capelet-support-desk-demo.todaypay-6043.chatgpt.site)
+[English](README.en.md) · [30秒演示视频](Capelet-Support-Desk-Demo.mp4) · [在线视频展示页](https://capelet-support-desk-demo.todaypay-6043.chatgpt.site)
 
 > 项目作品展示仓库，仅包含中英文说明和演示视频，不提供应用源码。项目是借助AI辅助开发的独立JavaScript原型，使用虚构电子商店及模拟政策资料。
 
@@ -27,7 +27,7 @@ Capelet Support Desk 将问题匹配到明确的政策条款，同时展示原�
 2. 将条件改为30天，展示期限内的结果。
 3. 询问能否配送至波兰；模拟政策没有覆盖时，不给出确定承诺，改为生成客服跟进草稿。
 
-[观看或下载演示视频](media/Capelet-Support-Desk-Demo.mp4)
+[观看或下载演示视频](Capelet-Support-Desk-Demo.mp4)
 
 也可以打开[在线视频展示页](https://capelet-support-desk-demo.todaypay-6043.chatgpt.site)播放。该链接是视频展示页，不是可操作的在线客服应用。
 
